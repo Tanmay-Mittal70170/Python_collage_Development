@@ -73,3 +73,24 @@ print(s.strip()) # remove all the spaces from left and right.
 p="Python is a good language, python is good , python is bad"
 print(p.count("python"))
 
+
+
+# Question 1: enter the string1 and second string 2 if string 1 in string 2 then take starting 
+# 4 letter of string 2 and add Restore word to it. 
+
+s1=input("enter the string1") # Tanmay
+s2=input("enter the string2") #TanmayRishabh
+s3=""
+if s1 in s2:
+    s3=s2[0:4]+"Restore"
+
+print(s3)
+
+
+# Question 2: Palindrome
+
+s=input("enter the palindrome")
+if s==s[::-1]:
+    print("palindrome")
+else:
+    print("Not palindrome")
