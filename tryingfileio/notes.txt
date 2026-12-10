@@ -1,0 +1,4 @@
+Python is great for scripting, automation, and backend development.
+Great code is clear, readable, and easy to maintain!
+Is recursion tricky at first? Yes, recursion takes practice, practice, and more practice.
+Keep coding every day, test edge cases, and keep learning!

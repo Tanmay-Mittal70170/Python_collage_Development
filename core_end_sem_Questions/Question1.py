@@ -30,9 +30,13 @@ for movie in sorted(finalunion):
     for movies in values:
         if movie in movies:
             count[movie]+=1
-
+if count:
+    most_popular = sorted(count.items(), key=lambda item: (-item[1], item[0]))[0]
+else:
+    most_popular = None
 
 print(values)
 print(finalintersection)
 print(finalunion)
 print(count)
+print(most_popular)
